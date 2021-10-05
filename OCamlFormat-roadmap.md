@@ -8,10 +8,10 @@
 - [ ] (doc2) Write the specification of the expected style of formatted code, for each construct, but only for the default profile.
 - [ ] (doc3) Write an odoc documentation for ocamlformat-rpc-lib and make the html files available.
 
-### Reduce the number of possible configurations
+### Towards a single configuration
 
-- [ ] (conf1) Decide for each styling option, whether it should be left untouched, be deprecated before being removed, having a behavior change of their default value. Use the specification written in (doc2) to come up with appropriate default values.
-- [ ] TODO: list all styling options
+- [ ] (conf1) Gather the opinion of the community, power users, maintainers of big projects using ocamlformat, about which options, which aspect of their configuration can be modified without having a negative impact on their projects.
+- [ ] (conf2) Decide for each styling option, whether it should be left untouched, be deprecated before being removed, having a behavior change of their default value. Use the specification written in (doc2) to come up with appropriate default values.
 
 ### Integration in editors
 
@@ -37,4 +37,140 @@ TODO
 
 ## Technical improvements
 
-TODO
+### Formatting of comments
+
+### Placement of comments
+
+### Reduce the number of possible configurations
+
+- [ ] `assignment-operator`
+  + [ ] `end-line`
+  + [ ] `begin-line`
+- [ ] `break-before-in`
+  + [ ] `fit-or-vertical`
+  + [ ] `auto`
+- [ ] `break-cases`
+  + [ ] `fit`
+  + [ ] `nested`
+  + [ ] `toplevel`
+  + [ ] `fit-or-vertical`
+  + [ ] `all`
+- [ ] `break-collection-expressions`
+  + [ ] `fit-or-vertical`
+  + [ ] `wrap`
+- [ ] `break-fun-decl`
+  + [ ] `wrap`
+  + [ ] `fit-or-vertical`
+  + [ ] `smart`
+- [ ] `break-fun-sig`
+  + [ ] `wrap`
+  + [ ] `fit-or-vertical`
+  + [ ] `smart`
+- [ ] `break-infix`
+  + [ ] `wrap`
+  + [ ] `fit-or-vertical`
+- [ ] `break-infix-before-func`
+- [ ] `break-separators`
+  + [ ] `after`
+  + [ ] `before`
+- [ ] `break-sequences`
+- [ ] `break-string-literals`
+  + [ ] `auto`
+  + [ ] `never`
+- [ ] `break-struct`
+  + [ ] `force`
+  + [ ] `naturals`
+- [ ] `cases-exp-indent`
+- [ ] `cases-matching-exp-indent`
+  + [ ] `normal`
+  + [ ] `compact`
+- [ ] `doc-comments`
+  + [ ] `after-when-possible`
+  + [ ] `before-except-val`
+  + [ ] `before`
+- [ ] `doc-comments-padding`
+- [ ] `doc-comments-tag-only`
+  + [ ] `default`
+  + [ ] `fit`
+- [ ] `dock-collection-brackets`
+- [ ] `exp-grouping`
+  + [ ] `parens`
+  + [ ] `preserve`
+- [ ] `extension-indent`
+- [ ] `field-space`
+  + [ ] `loose`
+  + [ ] `tight`
+  + [ ] `tight-decl`
+- [ ] `function-indent`
+- [ ] `function-indent-nested`
+  + [ ] `never`
+  + [ ] `always`
+  + [ ] `auto`
+- [ ] `if-then-else`
+  + [ ] `compact`
+  + [ ] `fit-or-vertical`
+  + [ ] `keyword-first`
+  + [ ] `k-r`
+- [ ] `indent-after-in`
+- [ ] `indicate-multiline-delimiters`
+  + [ ] `no`
+  + [ ] `space`
+  + [ ] `closing-on-separate-line`
+- [ ] `indicate-nested-or-patterns`
+  + [ ] `unsafe-no`
+  + [ ] `space`
+- [ ] `infix-precedence`
+  + [ ] `indent`
+  + [ ] `parens`
+- [ ] `leading-nested-match-parens`
+- [ ] `let-and`
+  + [ ] `compact`
+  + [ ] `sparse`
+- [ ] `let-binding-indent`
+- [ ] `let-binding-spacing`
+  + [ ] `compact`
+  + [ ] `sparse`
+  + [ ] `double-semicolon`
+- [ ] `let-module`
+  + [ ] `compact`
+  + [ ] `sparse`
+- [ ] `match-indent`
+- [ ] `match-indent-nested`
+  + [ ] `never`
+  + [ ] `always`
+  + [ ] `auto`
+- [ ] `module-item-spacing`
+  + [ ] `sparse`
+  + [ ] `preserve`
+  + [ ] `compact`
+- [ ] `nested-match`
+  + [ ] `wrap`
+  + [ ] `align`
+- [ ] `parens-ite`
+- [ ] `parens-tuple`
+  + [ ] `always`
+  + [ ] `multi-line-only`
+- [ ] `parens-tuple-patterns`
+  + [ ] `multi-line-only`
+  + [ ] `always`
+- [ ] `sequence-blank-line`
+  + [ ] `preserve-one`
+  + [ ] `compact`
+- [ ] `sequence-style`
+  + [ ] `terminator`
+  + [ ] `separator`
+  + [ ] `before`
+- [ ] `single-case`
+  + [ ] `compact`
+  + [ ] `sparse`
+- [ ] `space-around-arrays`
+- [ ] `space-around-lists`
+- [ ] `space-around-records`
+- [ ] `space-around-variants`
+- [ ] `stritem-extension-indent`
+- [ ] `type-decl`
+  + [ ] `compact`
+  + [ ] `sparse`
+- [ ] `type-decl-indent`
+- [ ] `wrap-comments`
+- [ ] `wrap-fun-args`
