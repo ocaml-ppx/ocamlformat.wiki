@@ -22,7 +22,7 @@
   + [ ] (ide1.2) Lessen the development burden: factorize the development of the emacs plugin by using some library or delegate its maintenance to the emacs/melpa community, this is mainly maintenance).
   + [ ] (ide1.3) Document the exposed ocamlformat API to use by the emacs integration.
 - [ ] (ide2) Improve experience with vscode (this is the primary focus).
-  + [ ] (ide2.1) Add the same emacs features: format invalid files, re-indent when pressing <tab>, indent the new line when pressing <enter>.
+  + [ ] (ide2.1) Add the same emacs features: format invalid files, re-indent when pressing `<tab>`, indent the new line when pressing `<enter>`.
   + [ ] (ide2.2) Document the exposed ocamlformat API to use by the vscode integration.
 
 ### Integration with dune
@@ -142,7 +142,7 @@ TODO
 - [ ] `module-item-spacing`
   + [ ] `sparse`
   + [ ] `preserve`
-  + [ ] `compact`
+  + [ ] `compact`: now the default for conventional profile (#1848)
 - [ ] `nested-match`
   + [ ] `wrap`
   + [ ] `align`
