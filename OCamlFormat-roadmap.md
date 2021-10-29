@@ -43,134 +43,84 @@ TODO
 
 ### Reduce the number of possible configurations
 
-- [ ] `assignment-operator`
-  + [ ] `end-line`
-  + [ ] `begin-line`
-- [ ] `break-before-in`
-  + [ ] `fit-or-vertical`
-  + [ ] `auto`
-- [ ] `break-cases`
-  + [ ] `fit`
-  + [ ] `nested`
-  + [ ] `toplevel`
-  + [ ] `fit-or-vertical`
-  + [ ] `all`
-- [ ] `break-collection-expressions`
-  + [ ] `fit-or-vertical`
-  + [ ] `wrap`
-- [ ] `break-fun-decl`
-  + [ ] `wrap`
-  + [ ] `fit-or-vertical`
-  + [ ] `smart`
-- [ ] `break-fun-sig`
-  + [ ] `wrap`
-  + [ ] `fit-or-vertical`
-  + [ ] `smart`
-- [ ] `break-infix`
-  + [ ] `wrap`
-  + [ ] `fit-or-vertical`
-- [ ] `break-infix-before-func`
-- [ ] `break-separators`
-  + [ ] `after`
-  + [ ] `before`
-- [ ] `break-sequences`
-- [ ] `break-string-literals`
-  + [ ] `auto`
-  + [ ] `never`
-- [ ] `break-struct`
-  + [ ] `force`
-  + [ ] `naturals`
-- [ ] `cases-exp-indent`
-- [ ] `cases-matching-exp-indent`
-  + [ ] `normal`
-  + [ ] `compact`
-- [ ] `doc-comments`
-  + [ ] `after-when-possible`
-  + [ ] `before-except-val`
-  + [ ] `before`
-- [ ] `doc-comments-padding`
-- [ ] `doc-comments-tag-only`
-  + [ ] `default`
-  + [ ] `fit`
-- [ ] `dock-collection-brackets`
-- [ ] `exp-grouping`
-  + [ ] `parens`
-  + [ ] `preserve`
-- [ ] `extension-indent`
-- [ ] `field-space`
-  + [ ] `loose`
-  + [ ] `tight`
-  + [ ] `tight-decl`
-- [ ] `function-indent`
-- [ ] `function-indent-nested`
-  + [ ] `never`
-  + [ ] `always`
-  + [ ] `auto`
-- [ ] `if-then-else`
-  + [ ] `compact`
-  + [ ] `fit-or-vertical`
-  + [ ] `keyword-first`
-  + [ ] `k-r`
-- [ ] `indent-after-in`
-- [ ] `indicate-multiline-delimiters`
-  + [ ] `no`
-  + [ ] `space`
-  + [ ] `closing-on-separate-line`
-- [ ] `indicate-nested-or-patterns`
-  + [ ] `unsafe-no`
-  + [ ] `space`
-- [ ] `infix-precedence`
-  + [ ] `indent`
-  + [ ] `parens`
-- [ ] `leading-nested-match-parens`
-- [ ] `let-and`
-  + [ ] `compact`
-  + [ ] `sparse`
-- [ ] `let-binding-indent`
-- [ ] `let-binding-spacing`
-  + [ ] `compact`
-  + [ ] `sparse`
-  + [ ] `double-semicolon`
-- [ ] `let-module`
-  + [ ] `compact`
-  + [ ] `sparse`
-- [ ] `match-indent`
-- [ ] `match-indent-nested`
-  + [ ] `never`
-  + [ ] `always`
-  + [ ] `auto`
-- [ ] `module-item-spacing`
-  + [ ] `sparse`
-  + [ ] `preserve`
-  + [ ] `compact`: now the default for conventional profile (#1848)
-- [ ] `nested-match`
-  + [ ] `wrap`
-  + [ ] `align`
-- [ ] `parens-ite`
-- [ ] `parens-tuple`
-  + [ ] `always`
-  + [ ] `multi-line-only`
-- [ ] `parens-tuple-patterns`
-  + [ ] `multi-line-only`
-  + [ ] `always`
-- [ ] `sequence-blank-line`
-  + [ ] `preserve-one`
-  + [ ] `compact`
-- [ ] `sequence-style`
-  + [ ] `terminator`
-  + [ ] `separator`
-  + [ ] `before`
-- [ ] `single-case`
-  + [ ] `compact`
-  + [ ] `sparse`
-- [ ] `space-around-arrays`
-- [ ] `space-around-lists`
-- [ ] `space-around-records`
-- [ ] `space-around-variants`
-- [ ] `stritem-extension-indent`
-- [ ] `type-decl`
-  + [ ] `compact`
-  + [ ] `sparse`
-- [ ] `type-decl-indent`
-- [ ] `wrap-comments`
-- [ ] `wrap-fun-args`
+- [ ] `align-cases` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `align-constructors-decl` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `align-variants-decl` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `assignment-operator` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `break-before-in` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `break-cases` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `fit` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `nested` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `toplevel` (:warning: in 0.20.0) (:x: in 0.21.0)
+  + [ ] `fit-or-vertical` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `all` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `break-collection-expressions` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `break-fun-decl` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `wrap` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `fit-or-vertical` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `smart` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `break-fun-sig` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `wrap` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `fit-or-vertical` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `smart` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `break-infix` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `break-infix-before-func` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `break-separators` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `break-sequences` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `break-string-literals` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `break-struct` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `cases-exp-indent` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `cases-matching-exp-indent` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `doc-comments` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `doc-comments-padding` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `doc-comments-tag-only` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `dock-collection-brackets` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `extension-indent` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `field-space` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `function-indent` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `function-indent-nested` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `if-then-else` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `compact` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `fit-or-vertical` (:warning: in 0.20.0) (:x: in 0.21.0)
+  + [ ] `keyword-first` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `k-r` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `indent-after-in` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `indicate-multiline-delimiters` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `no` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `space` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `closing-on-separate-line` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `indicate-nested-or-patterns` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `infix-precedence` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `leading-nested-match-parens` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `let-and` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `let-binding-indent` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `let-binding-spacing` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `compact` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `sparse` (:warning: in 0.20.0) (:x: in 0.21.0)
+  + [ ] `double-semicolon` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `let-module` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `match-indent` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `match-indent-nested` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `module-item-spacing` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `sparse` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `preserve` (:warning: in 0.20.0) (:x: in 0.21.0)
+  + [ ] `compact` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `nested-match` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `parens-ite` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `parens-tuple` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `parens-tuple-patterns` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `sequence-blank-line` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `sequence-style` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `terminator` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `separator` (:warning: in 0.21.0) (:x: in 0.22.0)
+  + [ ] `before` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `single-case` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `space-around-arrays` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `space-around-lists` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `space-around-records` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `space-around-variants` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `stritem-extension-indent` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `type-decl` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `type-decl-indent` (:warning: in 0.20.0) (:x: in 0.21.0)
+- [ ] `wrap-comments` (:warning: in 0.21.0) (:x: in 0.22.0)
+- [ ] `wrap-fun-args` (:warning: in 0.21.0) (:x: in 0.22.0)
