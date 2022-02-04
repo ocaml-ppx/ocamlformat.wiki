@@ -4,9 +4,9 @@
 
 ### Make documentation more beginner friendly
 
-- [ ] (doc1) Shorten the README, aim it towards beginners, do not speak about configuration much, put the extended doc in a new file README_for_experts (for power users). Do not encourage the use of customized configuration for beginners and new users.
+- [x] (doc1) Shorten the README, aim it towards beginners, do not speak about configuration much, put the extended doc in a new file README_for_experts (for power users). Do not encourage the use of customized configuration for beginners and new users.
 - [ ] (doc2) Write the specification of the expected style of formatted code, for each construct, but only for the default profile.
-- [ ] (doc3) Write an odoc documentation for ocamlformat-rpc-lib and make the html files available.
+- [x] (doc3) Write an odoc documentation for ocamlformat-rpc-lib and make the html files available.
 
 ### Towards a single configuration
 
